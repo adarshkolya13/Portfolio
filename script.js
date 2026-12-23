@@ -6,6 +6,7 @@ const examples = [
 ];
 const buttons = document.querySelectorAll('.switch button');
 buttons.forEach((button, index) => button.addEventListener('click', () => {
+  document.querySelector('.plan').dataset.choice = index;
   buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   document.querySelector('.result strong').textContent = examples[index][0];
   document.querySelector('.result p').textContent = examples[index][1];
