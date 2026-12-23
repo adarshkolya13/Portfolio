@@ -1,45 +1,12 @@
-// Typing animation
-const text = "Web Developer | Java Learner";
-let i = 0;
-
-function typing() {
-    if (i < text.length) {
-        document.getElementById("typing").innerHTML += text.charAt(i);
-        i++;
-        setTimeout(typing, 100);
-    }
-}
-typing();
-
-
-// Scroll animation
-const sections = document.querySelectorAll("section");
-
-window.addEventListener("scroll", () => {
-    sections.forEach(sec => {
-        const top = sec.getBoundingClientRect().top;
-        if (top < window.innerHeight - 100) {
-            sec.classList.add("show");
-        }
-    });
-});
-
-
-// Contact form
-document.getElementById("contactForm").addEventListener("submit", function(e){
-    e.preventDefault();
-
-    let name = document.getElementById("name").value.trim();
-    let email = document.getElementById("email").value.trim();
-    let message = document.getElementById("message").value.trim();
-    let output = document.getElementById("formMessage");
-
-    if(name === "" || email === "" || message === ""){
-        output.style.color = "red";
-        output.textContent = "Please fill all fields ❌";
-    } else {
-        output.style.color = "green";
-        output.textContent = "Message sent successfully ✔";
-        this.reset();
-    }
-});
+// Three illustrative outcomes. The live matcher runs in CampusFix.
+const examples = [
+  ['Likely duplicate', 'The wording differs, but the equipment and location match. Ask the reporter to confirm.'],
+  ['Check the position', 'Left depends on where you stand. Ask whether both people mean the same fan.'],
+  ['Separate repair', 'The desk is a different item in the same room. Keep its repair separate.']
+];
+const buttons = document.querySelectorAll('.switch button');
+buttons.forEach((button, index) => button.addEventListener('click', () => {
+  buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  document.querySelector('.result strong').textContent = examples[index][0];
+  document.querySelector('.result p').textContent = examples[index][1];
+}));

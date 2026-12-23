@@ -1,92 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adarsh Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adarsh B | Software development portfolio</title>
+<meta name="description" content="Engineering student building web applications with React and PostgreSQL. Explore the CampusFix repair demo, Abhedya SQL work and Python projects.">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
-
 <body>
-
-<!-- HERO -->
-<header class="hero">
-    <div class="hero-content">
-        <h1>Adarsh</h1>
-        <h2 id="typing"></h2>
-        <a href="#projects" class="btn">View My Work</a>
-    </div>
-</header>
-
-<!-- ABOUT -->
-<section id="about">
-    <h2>About Me</h2>
-
-    <div class="profile-pic">
-        <img src="images/profile.jpg" alt="Profile Photo">
-    </div>
-
-    <p>
-        I am learning web development and building my first website from scratch.
-    </p>
-
-    <a href="#" class="btn">Download Resume</a>
+<a class="skip" href="#work">Skip to projects</a>
+<header><nav aria-label="Main"><a class="brand" href="#top">AB<span>.</span></a><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/adarshkolya13">GitHub ↗</a></nav></header>
+<main id="top">
+<section class="intro">
+<div><p class="tag"><i></i> Open to software internships</p>
+<h1>Adarsh B<span>.</span></h1>
+<p class="lead">I build web apps and design the databases behind them.</p>
+<p>I'm an engineering student at St Joseph Engineering College. I helped build CampusFix to handle a question our college faces every day. When two students report a fault, how many repairs should the office assign?</p>
+<a class="button" href="#work">Explore my work ↓</a><a class="text" href="https://github.com/adarshkolya13">GitHub profile ↗</a></div>
+<aside aria-label="Interactive CampusFix example">
+<div class="row"><b>CampusFix</b><small>Interactive example</small></div>
+<h2>One repair or two?</h2>
+<p>Room 3505 already has a report for the east fan. Pick a second report.</p>
+<div class="switch" role="group" aria-label="Second report"><button aria-pressed="true">Ceiling fan · East</button><button aria-pressed="false">Fan · Left</button><button aria-pressed="false">Desk · East</button></div>
+<div class="result" aria-live="polite"><strong>Likely duplicate</strong><p>The wording differs, but the equipment and location match. Ask the reporter to confirm.</p></div>
+<a href="https://campusfix-sjec-pbl.vercel.app/#/demo">Watch the full repair replay ↗</a></aside>
 </section>
-
-<!-- SKILLS -->
-<section id="skills">
-    <h2>Skills</h2>
-
-    <div class="skill-badges">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-    </div>
+<section id="work"><div class="row"><h2>Selected projects</h2><small>01 — 03</small></div>
+<article><div><small>01 / Team project</small><h3>CampusFix</h3><p class="tech">React · JavaScript · Supabase · PostgreSQL</p></div><div><p>Students report faults, department heads sign requests and maintenance workers collect printed work orders. The original reporter can verify the repair or reopen it.</p><p>I worked on the approval flow, duplicate suggestions and printable forms. I also fixed a crash in the student complaint list when a new status was missing from the filter.</p><a href="https://campusfix-sjec-pbl.vercel.app/#/demo">Replay a sample repair ↗</a></div></article>
+<article><div><small>02 / Team project</small><h3>Abhedya</h3><p class="tech">SQL · PostgreSQL · PostGIS</p></div><div><p>Emergency response teams need reliable records of SOS reports, assignments and shelter check-ins.</p><p>I added database checks for invalid counts, indexes for assignment history and shelter locations, and SQL tests to verify the migration.</p><a href="https://github.com/alstondsouza23/ETP/commit/3b3fc040ef21c96015db9da2e226de1acb29f600">Review my SQL changes ↗</a></div></article>
+<article><div><small>03 / Coursework</small><h3>Student profiles</h3><p class="tech">Python · Gradio</p></div><div><p>I built two forms that turn a student's subject preferences, hobbies and career goals into a readable profile. The examples show how Python handles single and multiple selections.</p><a href="https://github.com/adarshkolya13/etpgit">View the code ↗</a></div></article>
 </section>
-
-<!-- PROJECTS -->
-<section id="projects">
-    <h2>Projects</h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <h3>Portfolio Website</h3>
-            <p>Built using HTML, CSS and JavaScript.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>Java Mini Project</h3>
-            <p>Console-based Java application.</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- SOCIAL -->
-<section id="social">
-    <h2>Connect With Me</h2>
-    <a href="https://github.com/adarshkolya13" target="_blank" class="btn">GitHub</a>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-    <h2>Contact Me</h2>
-
-    <form id="contactForm">
-        <input type="text" id="name" placeholder="Name">
-        <input type="email" id="email" placeholder="Email">
-        <textarea id="message" placeholder="Message"></textarea>
-        <button type="submit" class="btn">Send</button>
-        <p id="formMessage"></p>
-    </form>
-</section>
-
-<footer>
-    © 2026 Adarsh
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+<section id="about"><h2>What I’m looking for</h2><p class="lead">A software internship where I can build features, write tests and learn through code review.</p><p>I enjoy moving between a React interface and the SQL behind it. I also work with Python and Java.</p><a class="button" href="https://github.com/adarshkolya13">Find me on GitHub ↗</a></section>
+</main>
+<footer><b>Adarsh B</b><a href="#top">Back to top ↑</a></footer>
+</body></html>
