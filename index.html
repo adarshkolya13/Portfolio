@@ -3,36 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adarsh B | Software development portfolio</title>
-<meta name="description" content="Engineering student building web applications with React and PostgreSQL. Explore the CampusFix repair demo, Secure Chat and Python projects.">
+<title>Adarsh B — Full-stack developer in Mangaluru</title>
+<meta name="description" content="I'm Adarsh, a third-year engineering student at SJEC. Try the CampusFix repair example and explore SmartMess, Secure Chat and my other projects.">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#work">Skip to projects</a>
 <header><nav aria-label="Main"><a class="brand" href="#top">AB<span>.</span></a><a href="#work">Projects</a><a href="#about">Contact</a><a href="https://github.com/adarshkolya13">GitHub ↗</a></nav></header>
-<main id="top">
+<main>
 <section class="intro">
-<div><p class="tag"><i></i> Open to full-stack internships</p>
-<h1>Adarsh B<span>.</span></h1>
-<p class="lead">I build full-stack apps with React and PostgreSQL.</p>
-<p>I study Computer Science and Business Systems at St Joseph Engineering College. Our team placed second in PBL with CampusFix, a web app for reporting campus repairs and tracking them to completion.</p>
-<a class="button" href="#work">Explore my work ↓</a><a class="text" href="https://github.com/adarshkolya13">GitHub profile ↗</a></div>
-<aside aria-label="Interactive CampusFix example">
-<div class="row"><b>CampusFix</b><small>Try the demo</small></div>
+<div><small class="status">Open to full-stack internships</small>
+<h1>Hi, I’m <em>Adarsh.</em></h1>
+<p class="lead">I build software for the little things that slow down campus life.</p>
+<p>I’m a third-year Computer Science and Business Systems student at St Joseph Engineering College in Mangaluru. Two questions got me building lately. Who’s fixing the fan in our classroom? And how much rice should the mess cook tomorrow?</p>
+<a class="button" href="#work">See my projects ↓</a><a class="text" href="#about">Get in touch</a></div>
+<figure><img src="adarsh.webp" width="700" height="700" alt="Adarsh B smiling in a brown collared shirt"><figcaption>Adarsh B <span>Mangaluru, India</span></figcaption></figure>
+</section>
+<section id="work"><h2>Selected projects</h2>
+<article class="feature"><div><small>01 / Team project · PBL runner-up</small><h3>CampusFix</h3>
+<p class="tech">React · JavaScript · Supabase · PostgreSQL</p>
+<p>Our college uses paper forms to request repairs. My team built a way to follow a complaint from the first report through department approvals to a printed work order. The person who reported it can verify the fix or reopen the request.</p>
+<p>I worked on approvals, duplicate suggestions and printable forms. The tricky part was deciding when two reports describe the same fault. Even “left” can mean a different fan depending on where you stand.</p>
+<p>Our team placed second in the college PBL competition.</p></div><aside aria-label="Interactive CampusFix example">
+<div class="row"><b>Room 3505</b><small>Try the demo</small></div>
 <h2>One repair or two?</h2>
-<p>Room 3505 already has a report for the east fan. Select another report to compare.</p>
+<p>Someone reported the east fan. Pick a second report to see how I’d handle it.</p>
 <div class="plan" aria-hidden="true"><div class="fan">✣</div><div class="fan east">✣</div><div class="desk"></div><div class="desk right"></div><small>3505</small><small>East →</small></div>
 <div class="switch" role="group" aria-label="Second report"><button aria-pressed="true">Ceiling fan · East</button><button aria-pressed="false">Fan · Left</button><button aria-pressed="false">Desk · East</button></div>
 <div class="result" aria-live="polite"><strong>Likely duplicate</strong><p>The wording differs, but the equipment and location match. Ask the reporter to confirm.</p></div>
-<a href="https://campusfix-sjec-pbl.vercel.app/#/demo">Watch the full repair replay ↗</a></aside>
-</section>
-<section id="work"><div class="row"><h2>Selected projects</h2><small>01 — 03</small></div>
-<article><div><small>01 / PBL runner-up · Team project</small><h3>CampusFix</h3><p class="tech">React · JavaScript · Supabase · PostgreSQL</p></div><div><p>Students report faults, department heads sign requests and maintenance workers collect printed work orders. The original reporter can verify the repair or reopen it.</p><p>I worked on the approval flow, duplicate suggestions and printable forms. I also fixed a crash in the student complaint list when a new status was missing from the filter.</p><a href="https://campusfix-sjec-pbl.vercel.app/#/demo">Replay a sample repair ↗</a></div></article>
-<article><div><small>02 / Computer networks</small><h3>Secure Chat</h3><p class="tech">Python · TCP sockets · AES-GCM</p></div><div><p>Two people join a chat from separate clients. Each client shares a different session key with the server.</p><p>The server decrypts each message and encrypts it again for each recipient. This demo shows why an encrypted connection can still leave messages readable by the server.</p><a href="https://github.com/adarshkolya13/secure-chat">Run the chat locally ↗</a></div></article>
-<article><div><small>03 / Coursework</small><h3>Student profiles</h3><p class="tech">Python · Gradio</p></div><div><p>I built two forms that turn a student's subject preferences, hobbies and career goals into a readable profile. The examples show how Python handles single and multiple selections.</p><a href="https://github.com/adarshkolya13/etpgit">View the code ↗</a></div></article>
-</section>
-<section id="about"><h2>Let’s connect</h2><p class="lead">I’m looking for a full-stack internship where I can build features, write tests and learn through code review.</p><p>I enjoy moving between a React interface and the SQL behind it. I also work with Python and Java.</p><a class="button" href="mailto:adarshkolya13@gmail.com">adarshkolya13@gmail.com</a><a class="text" href="https://www.linkedin.com/in/adarsh-b-ba973b308/">LinkedIn ↗</a></section>
+<a href="https://campusfix-sjec-pbl.vercel.app/#/demo">Follow a sample repair ↗</a></aside></article>
+<article><div><small>02 / Food waste</small><h3>SmartMess</h3><p class="tech">React · Node.js · Express · MySQL</p></div>
+<div><p>Cooking for everyone on the hostel register can leave a lot of rice in the pot. I built a planner that uses past attendance and current confirmations to estimate how many portions to prepare.</p><p>The kitchen can log what it cooked and what came back. MySQL triggers flag unusually high waste, down to the individual dish.</p><a href="https://github.com/adarshkolya13/SmartMess">Explore SmartMess on GitHub ↗</a></div></article>
+<article><div><small>03 / Computer networks</small><h3>Secure Chat</h3><p class="tech">Python · TCP sockets · AES-GCM</p></div><div><p>Two people join a chat from separate clients. Each client shares a different session key with the server.</p><p>The server decrypts each message and encrypts it again for each recipient. This demo shows why an encrypted connection can still leave messages readable by the server.</p><a href="https://github.com/adarshkolya13/secure-chat">Run the chat locally ↗</a></div></article>
+<article><div><small>04 / Coursework</small><h3>Student profiles</h3><p class="tech">Python · Gradio</p></div><div><p>I built two forms that turn a student's subject preferences, hobbies and career goals into a readable profile. The examples show how Python handles single and multiple selections.</p><a href="https://github.com/adarshkolya13/etpgit">View the code ↗</a></div></article>
+<article><div><small>05 / Hardware</small><h3>IoT gas sensor</h3></div><p>I’ve also worked on a gas sensor project, a chance to try IoT alongside my web projects.</p></article></section>
+
+<section id="about"><h2>Let’s talk.</h2><p class="lead">I’m looking for a software development internship where I can build features, write tests and learn from code reviews.</p><p>I enjoy working on both sides of a feature, from the React form someone fills in to the SQL query that brings their data back.</p><a class="button" href="mailto:adarshkolya13@gmail.com">adarshkolya13@gmail.com</a><a class="text" href="https://www.linkedin.com/in/adarsh-b-ba973b308/">LinkedIn ↗</a></section>
 </main>
-<footer><b>Adarsh B</b><a href="#top">Back to top ↑</a></footer>
-</body></html>
+<footer><b>Adarsh B</b><a href="#top">Back to top ↑</a></footer></body></html>
